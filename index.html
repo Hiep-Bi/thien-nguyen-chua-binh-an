@@ -49,7 +49,7 @@
       padding: 36px 20px;
       text-align: center;
       box-shadow: var(--shadow-lg);
-      margin-bottom: 24px;
+      margin-bottom: 20px;
       position: relative;
       overflow: hidden;
     }
@@ -98,6 +98,39 @@
       margin: 0 auto;
     }
 
+    /* Date Banner */
+    .date-banner {
+      background: #ffffff;
+      border: 2px solid #f59e0b;
+      border-radius: 14px;
+      padding: 14px 20px;
+      margin-bottom: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      box-shadow: var(--shadow);
+      text-align: center;
+    }
+
+    .date-banner .icon {
+      font-size: 26px;
+    }
+
+    .date-banner .title {
+      font-size: 11px;
+      font-weight: 700;
+      color: #b45309;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .date-banner .val {
+      font-size: 16px;
+      font-weight: 800;
+      color: #1f2937;
+    }
+
     /* Message from Hiep Box */
     .hiep-message {
       background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
@@ -128,7 +161,7 @@
       background: #ffffff;
       border-radius: 10px;
       padding: 10px 14px;
-      margin: 10px 0 6px 0;
+      margin: 10px 0 8px 0;
       border-left: 4px solid #d97706;
       font-weight: 600;
       color: #b45309;
@@ -374,6 +407,30 @@
       font-size: 12px;
     }
 
+    /* Focus Card */
+    .focus-card {
+      background: #f0fdf4;
+      border: 2px solid #22c55e;
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 14px;
+    }
+
+    .focus-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: #15803d;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .focus-desc {
+      font-size: 13px;
+      color: #166534;
+    }
+
     /* Dress Code Palette */
     .color-palette {
       display: flex;
@@ -507,17 +564,17 @@
     
     <!-- Hero Banner -->
     <header class="hero">
-      <div class="badge-pill">🌸 Thứ Bảy, 12/12/2026 🌸</div>
+      <div class="badge-pill">🌸 Chủ Nhật, 13/12/2026 🌸</div>
       <h1>KẾ HOẠCH THIỆN NGUYỆN<br>MÁI ẤM CHÙA BÌNH AN</h1>
       <p>Gieo mầm nhân ái – Sưởi ấm những nụ cười thơ ngây và những ánh mắt neo đơn</p>
     </header>
 
     <!-- Date Banner -->
-    <div style="background: #ffffff; border: 2px solid #f59e0b; border-radius: 14px; padding: 14px 20px; margin-bottom: 22px; display: flex; align-items: center; justify-content: center; gap: 12px; box-shadow: var(--shadow); text-align: center;">
-      <span style="font-size: 26px;">📅</span>
+    <div class="date-banner">
+      <span class="icon">📅</span>
       <div>
-        <div style="font-size: 11px; font-weight: 700; color: #b45309; text-transform: uppercase; letter-spacing: 0.5px;">Thời Gian Chính Thức</div>
-        <div style="font-size: 16px; font-weight: 800; color: #1f2937;">Thứ Bảy, Ngày 12/12/2026 (Từ 07:30 – 13:00)</div>
+        <div class="title">Thời Gian Chính Thức</div>
+        <div class="val">Chủ Nhật, Ngày 13/12/2026 (Từ 07:30 – 12:30 Sáng)</div>
       </div>
     </div>
 
@@ -529,10 +586,10 @@
       <div class="hiep-content">
         <p>Thân gửi các bạn trong nhóm,</p>
         <div class="hiep-highlight">
-          ✨ "Toàn bộ kinh phí chuyến đi và các phần quà mình (Hiệp) sẽ lo toàn bộ! Các bạn tham gia cùng mình chỉ cần phụ sức, góp tấm lòng và đồng hành để mang niềm vui đến cho các bé và các cụ nhé."
+          ✨ "Toàn bộ kinh phí chuyến đi và các phần quà mình (Hiệp) sẽ lo trọn gói! Các bạn tham gia cùng mình chỉ cần phụ sức, góp tấm lòng và đồng hành để mang niềm vui đến cho các bé và các cụ nhé."
         </div>
         <p style="margin-top: 8px;">
-          🎁 <strong>Khuyến khích mang thêm:</strong> Bạn nào ở nhà có <em>vật dụng người lớn không dùng nữa (quần áo lành lặn, khăn ấm, đồ sinh hoạt...)</em> hoặc <em>đồ chơi trẻ em, truyện tranh, gấu bông...</em> thì cứ thoải mái gom đem theo nhé! Mái ấm và các em nhỏ sẽ rất vui và trân quý.
+          🎁 <strong>Khuyến khích mang thêm:</strong> Bạn nào ở nhà có <em>vật dụng người lớn không dùng nữa (quần áo lành lặn, khăn ấm, đồ sinh hoạt...)</em> hoặc <em>đồ chơi trẻ em, truyện tranh, gấu bông...</em> thì cứ thoải mái gom đem theo nhé! Chủ Nhật các bé được nghỉ học nên sẽ ở chùa đông đủ để cùng chơi đùa với chúng mình.
         </p>
       </div>
     </section>
@@ -547,7 +604,7 @@
       <div class="info-box">
         <span class="icon">🏡</span>
         <span class="label">Điểm Đến</span>
-        <span class="val"><a href="https://share.google/LwZzILqKpzudLwFeT" target="_blank" style="color: inherit; text-decoration: underline;">Chùa Bình An (Xem Maps)</a></span>
+        <span class="val"><a href="https://share.google/LwZzILqKpzudLwFeT" target="_blank" style="color: inherit; text-decoration: underline;">Chùa Bình An (Maps)</a></span>
       </div>
       <div class="info-box">
         <span class="icon">👥</span>
@@ -556,8 +613,8 @@
       </div>
       <div class="info-box">
         <span class="icon">🤝</span>
-        <span class="label">Đối Tượng</span>
-        <span class="val">30+ Bé & 40+ Cụ già</span>
+        <span class="label">Đối Tượng Mái Ấm</span>
+        <span class="val">35 Cụ già & 25 Em nhỏ</span>
       </div>
     </section>
 
@@ -569,14 +626,16 @@
       </div>
       <div class="story-content">
         <p>
-          Chùa Bình An (Trường Hạ Ni Chúng) tọa lạc tại <strong>4395/1 Nguyễn Cửu Phú, P. Tân Tạo A, Q. Bình Tân, TP.HCM</strong>. Nơi đây như một tổ ấm bình yên âm thầm che chở cho <strong>hơn 30 em nhỏ mồ côi</strong> (từ tuổi sơ sinh đến cấp 1, cấp 2) và <strong>hơn 40 cụ già neo đơn</strong>, tàn tật không nơi nương tựa.
+          Chùa Bình An (Trường Hạ Ni Chúng) tọa lạc tại <strong>4395/1 Nguyễn Cửu Phú, P. Tân Tạo A, Q. Bình Tân, TP.HCM</strong>. Nơi đây hiện đang che chở và chăm sóc cho một đại gia đình gồm:
         </p>
+        <ul style="margin: 8px 0 10px 20px; font-size: 13.5px;">
+          <li>👵 <strong>35 cụ già neo đơn</strong>, tàn tật, không nơi nương tựa.</li>
+          <li>👶 <strong>25 em nhỏ mồ côi</strong> đang trong độ tuổi ăn học.</li>
+          <li>🙏 <strong>15 Sư cô cùng 10 cô công quả</strong> ngày đêm phụ trách chăm nom và nấu nướng.</li>
+        </ul>
         <div class="story-highlight">
-          "Không trông chờ hoàn toàn vào từ thiện, các Sư cô ngày đêm tự tay gói và nấu từng mẻ bánh chưng chay để bán kiếm tiền trang trải tã sữa, học phí cho các bé và thuốc men cho các cụ."
+          "Nhà chùa hiện đang cần kinh phí để trang trải tiền học phí cho 25 em nhỏ đến trường và viện phí, thuốc men cho 35 cụ già. Sự chung tay chia sẻ thiết thực lúc này là nguồn động viên vô cùng to lớn đối với mái ấm."
         </div>
-        <p>
-          Mái ấm nằm trong hẻm sâu, ít khi xuất hiện trên truyền thông nên rất cần sự sẻ chia, ghé thăm từ những tấm lòng chân thành.
-        </p>
       </div>
     </section>
 
@@ -584,7 +643,7 @@
     <section class="card">
       <div class="card-title">
         <div class="tag-icon">⏳</div>
-        <span>Lịch Trình Chi Tiết (Thứ Bảy, Ngày 12/12/2026)</span>
+        <span>Lịch Trình Chi Tiết (Chủ Nhật, Ngày 13/12/2026)</span>
       </div>
 
       <div class="route-banner">
@@ -609,8 +668,7 @@
           <div class="timeline-header">Tập trung tại Cổng ĐH Bách Khoa (268 Lý Thường Kiệt, Q.10)</div>
           <div class="timeline-desc">
             • 10 bạn có mặt đầy đủ trước cổng trường, điểm danh và kiểm tra xe cộ, xăng xe.<br>
-            • Nhóm có thể ghé ăn sáng / cà phê nhẹ ngay đối diện trường.<br>
-            • Tập kết các túi đồ chơi cũ, đồ dùng người lớn mang theo (nếu có).
+            • Nhóm ăn sáng / cà phê nhẹ đối diện trường và gom các túi đồ chơi, đồ dùng mang theo.
           </div>
         </div>
 
@@ -618,126 +676,160 @@
           <div class="timeline-dot"></div>
           <span class="timeline-time">08:00 – 08:45</span>
           <div class="timeline-header">Xuất phát di chuyển sang Bình Tân</div>
-          <div class="timeline-desc">Cả đoàn cùng chạy xe máy theo đường 3 Tháng 2 và Kinh Dương Vương hướng về Chùa Bình An. Đường rộng rãi, thẳng tắp, đi rất êm và an toàn.</div>
+          <div class="timeline-desc">Cả đoàn cùng chạy xe máy theo đường 3 Tháng 2, Hồng Bàng và Kinh Dương Vương hướng về Chùa Bình An. Đường rộng rãi, thẳng tắp, đi rất êm và an toàn.</div>
         </div>
 
         <div class="timeline-item">
           <div class="timeline-dot"></div>
-          <span class="timeline-time">08:45 – 09:30</span>
-          <div class="timeline-header">Đến Chùa & Tiếp nhận hàng quà</div>
-          <div class="timeline-desc">Làm lễ chào quý Sư cô. Nhóm hậu cần phối hợp với xe giao hàng chuyển toàn bộ gạo, sữa, bỉm, gia vị vào kho bếp của chùa.</div>
+          <span class="timeline-time">08:45 – 09:15</span>
+          <div class="timeline-header">Đến Chùa & Trao gửi phần quà</div>
+          <div class="timeline-desc">Chào quý Sư cô, chuyển các thùng cháo gói, mì gói, cà phê G7 và sữa vào kho. Trưởng đoàn trao phong bì cúng dường kinh phí học phí cho các bé và thuốc men cho các cụ.</div>
         </div>
 
         <div class="timeline-item">
           <div class="timeline-dot"></div>
-          <span class="timeline-time">09:30 – 11:00</span>
-          <div class="timeline-header">Vui chơi với các bé & Thăm hỏi các cụ già</div>
+          <span class="timeline-time">09:15 – 11:30</span>
+          <div class="timeline-header">Hoạt náo vui chơi với 25 bé & Thăm hỏi 35 cụ già</div>
           <div class="timeline-desc">
-            • <strong>Nhóm Hoạt náo:</strong> Tổ chức hát múa, đố vui, phát bánh kẹo, sữa chua, tặng đồ chơi và bế ẵm chơi cùng các bé mồ côi.<br>
-            • <strong>Nhóm Thăm hỏi:</strong> Ghé thăm khu phòng các cụ già neo đơn, bóp tay bóp chân, trao các vật dụng hữu ích và trò chuyện cùng các cụ.
+            • <strong>Nhánh Trẻ Em (Chủ Nhật các bé ở nhà đông đủ):</strong> Tổ chức trò chơi, hát múa, đố vui, phát 25 phần sữa tươi, bánh kẹo và trao tặng đồ chơi, truyện tranh.<br>
+            • <strong>Nhánh Người Già:</strong> Ghé thăm các phòng của 35 cụ già, bóp tay bóp chân, pha cà phê G7 cho các cụ uống, trò chuyện và lắng nghe tâm sự để các cụ vơi bớt nỗi cô đơn.
           </div>
         </div>
 
         <div class="timeline-item">
           <div class="timeline-dot"></div>
-          <span class="timeline-time">11:00 – 12:15</span>
-          <div class="timeline-header">Phụ giúp bữa trưa & Dùng cơm chay thanh tịnh</div>
-          <div class="timeline-desc">Hỗ trợ các Sư cô bưng bê thức ăn, đút cơm cho các bé nhỏ. Sau đó cả nhóm xin phép cùng dùng bữa cơm chay thanh tịnh tại chùa.</div>
+          <span class="timeline-time">11:30 – 12:15</span>
+          <div class="timeline-header">Dùng cơm chay thanh tịnh cùng nhà chùa</div>
+          <div class="timeline-desc">Hỗ trợ các cô bưng bê thức ăn trưa và cùng nhau dùng bữa cơm chay ấm áp tại chùa.</div>
         </div>
 
         <div class="timeline-item">
           <div class="timeline-dot"></div>
           <span class="timeline-time">12:15 – 12:45</span>
           <div class="timeline-header">Dọn dẹp & Chào tạm biệt</div>
-          <div class="timeline-desc">Quét dọn sạch sẽ khu vực nhóm sinh hoạt. Chào quý Sư cô và các bé trước giờ ngủ trưa. Mua ủng hộ bánh chưng chay của các cô về làm quà.</div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <span class="timeline-time">13:00 Trở đi</span>
-          <div class="timeline-header">Kết thúc chuyến đi ý nghĩa</div>
-          <div class="timeline-desc">Cả nhóm cùng lên đường trở về lại khu vực Bách Khoa / nhà riêng an toàn. Tràn đầy năng lượng tích cực và sự bình an.</div>
+          <div class="timeline-desc">Quét dọn sạch sẽ khu vực sinh hoạt, chào quý Sư cô, các cụ và các bé trước giờ nghỉ trưa. Khởi hành về lại Bách Khoa an toàn.</div>
         </div>
       </div>
     </section>
 
-    <!-- Danh Mục Quà Tặng -->
+    <!-- Danh Mục Quà Tặng (Đã cập nhật theo nhu cầu thực tế của Sư) -->
     <section class="card">
       <div class="card-title">
         <div class="tag-icon">🎁</div>
-        <span>Danh Mục Phần Quà Chuẩn Bị</span>
+        <span>Danh Mục Phần Quà Chuẩn Bị (Theo Nhu Cầu Thực Tế)</span>
       </div>
 
-      <!-- Bếp ăn & làm bánh -->
-      <div class="gift-category">
-        <div class="gift-cat-header">🍚 Nhu yếu phẩm bếp ăn & Sản xuất bánh chưng chay</div>
-        <div class="gift-list">
-          <div class="gift-item">
-            <span class="name">Gạo ngon thơm dẻo</span>
-            <span class="qty">150 kg</span>
-          </div>
-          <div class="gift-item">
-            <span class="name">Nếp thơm loại 1 (làm bánh)</span>
-            <span class="qty">50 kg</span>
-          </div>
-          <div class="gift-item">
-            <span class="name">Đậu xanh bóc vỏ (làm bánh)</span>
-            <span class="qty">10 kg</span>
-          </div>
-          <div class="gift-item">
-            <span class="name">Dầu ăn thực vật cao cấp</span>
-            <span class="qty">3 Can (5L)</span>
-          </div>
-          <div class="gift-item">
-            <span class="name">Gia vị chay (Hạt nêm, xì dầu, đường)</span>
-            <span class="qty">1 Thùng trọn bộ</span>
-          </div>
-          <div class="gift-item">
-            <span class="name">Mì gói / Hủ tiếu chay</span>
-            <span class="qty">6 Thùng</span>
-          </div>
+      <!-- Quỹ cúng dường trọng tâm -->
+      <div class="focus-card">
+        <div class="focus-title">🎓 Quỹ Hỗ Trợ Học Tập & Y Tế (Trọng tâm hàng đầu)</div>
+        <div class="focus-desc">
+          Phong bì cúng dường trang trọng gửi Sư cô: <strong>Hỗ trợ kinh phí đóng học phí đến trường cho 25 em nhỏ</strong> và quỹ thuốc men, y tế chăm sóc cho 35 cụ già neo đơn lúc ốm đau.
         </div>
       </div>
 
-      <!-- Trẻ em -->
+      <!-- Quà cho 35 cụ -->
       <div class="gift-category">
-        <div class="gift-cat-header">🍼 Dinh dưỡng & Vệ sinh cho các bé nhỏ</div>
+        <div class="gift-cat-header">☕ Chăm sóc dinh dưỡng cho 35 Cụ già neo đơn</div>
         <div class="gift-list">
           <div class="gift-item">
-            <span class="name">Sữa tươi tiệt trùng (Fami / Vinamilk)</span>
-            <span class="qty">6 Thùng</span>
+            <span class="name">Cháo gói ăn liền (dễ tiêu hóa)</span>
+            <span class="qty">3 Thùng</span>
           </div>
           <div class="gift-item">
-            <span class="name">Tã / Bỉm dán trẻ em (Size M, L, XL)</span>
-            <span class="qty">5 Bịch đại</span>
+            <span class="name">Cà phê hòa tan G7 (loại lớn)</span>
+            <span class="qty">2 Bịch đại</span>
           </div>
           <div class="gift-item">
-            <span class="name">Bánh mềm, thạch rau câu, kẹo</span>
+            <span class="name">Bánh mềm xốp dinh dưỡng</span>
             <span class="qty">35 Phần</span>
           </div>
           <div class="gift-item">
-            <span class="name">Sữa chua ăn liền dinh dưỡng</span>
-            <span class="qty">2 Thùng</span>
+            <span class="name">Sữa tươi tiệt trùng cho người lớn</span>
+            <span class="qty">1 Thùng</span>
           </div>
         </div>
       </div>
 
-      <!-- Người già & Mái ấm -->
+      <!-- Quà cho 25 bé -->
       <div class="gift-category">
-        <div class="gift-cat-header">👵 Chăm sóc các cụ già & Quỹ mái ấm</div>
+        <div class="gift-cat-header">🎒 Dinh dưỡng & Tiếp sức cho 25 Em nhỏ đến trường</div>
         <div class="gift-list">
           <div class="gift-item">
-            <span class="name">Tã dán người lớn dành cho các cụ</span>
-            <span class="qty">4 Bịch đại</span>
+            <span class="name">Sữa tươi tiệt trùng (cho bé mang đi học)</span>
+            <span class="qty">3 Thùng</span>
           </div>
           <div class="gift-item">
-            <span class="name">Dầu gió / Dầu xoa bóp giảm đau</span>
-            <span class="qty">10 Chai</span>
+            <span class="name">Bánh kẹo, thạch rau câu chia phần</span>
+            <span class="qty">25 Phần</span>
           </div>
           <div class="gift-item" style="grid-column: 1 / -1;">
-            <span class="name">Phong bì cúng dường gửi Sư cô (phụ tiền điện nước & viện phí)</span>
-            <span class="qty">1 Phần trang trọng</span>
+            <span class="name">Đồ chơi trẻ em, truyện tranh, gấu bông (các bạn tự gom mang theo)</span>
+            <span class="qty">Nhiều phần quà</span>
           </div>
+        </div>
+      </div>
+
+      <!-- Bếp ăn chung -->
+      <div class="gift-category">
+        <div class="gift-cat-header">🍲 Nhu yếu phẩm bếp ăn Mái ấm (15 Sư cô & 10 Cô công quả)</div>
+        <div class="gift-list">
+          <div class="gift-item">
+            <span class="name">Mì gói chay dinh dưỡng</span>
+            <span class="qty">3 Thùng</span>
+          </div>
+          <div class="gift-item">
+            <span class="name">Dầu ăn thực vật cao cấp</span>
+            <span class="qty">1 Can (5L)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Phân Công Nhóm 10 Bạn -->
+    <section class="card">
+      <div class="card-title">
+        <div class="tag-icon">👥</div>
+        <span>Phân Công Nhiệm Vụ (Team 10 Bạn)</span>
+      </div>
+      <div class="team-grid">
+        <div class="role-card">
+          <div class="role-header">
+            <span>Trưởng Đoàn & Điều Phối</span>
+            <span class="role-count">1 Bạn (Hiệp)</span>
+          </div>
+          <div class="role-desc">Phụ trách chung kinh phí, liên hệ Sư cô, kiểm soát lịch trình và trao phong bì cúng dường cho nhà chùa.</div>
+        </div>
+
+        <div class="role-card">
+          <div class="role-header">
+            <span>Ban Hậu Cần & Quà Tặng</span>
+            <span class="role-count">2 Bạn</span>
+          </div>
+          <div class="role-desc">Chuyển các thùng cháo, mì, cà phê G7, sữa vào kho; chia sẵn 25 phần bánh kẹo cho các em nhỏ.</div>
+        </div>
+
+        <div class="role-card">
+          <div class="role-header">
+            <span>Ban Thăm Hỏi 35 Cụ Già</span>
+            <span class="role-count">3 Bạn</span>
+          </div>
+          <div class="role-desc">Tập trung sang các phòng thăm hỏi 35 cụ, bóp tay bóp chân, pha cà phê G7, trò chuyện và lắng nghe tâm sự cùng các cụ.</div>
+        </div>
+
+        <div class="role-card">
+          <div class="role-header">
+            <span>Ban Hoạt Náo 25 Em Nhỏ</span>
+            <span class="role-count">3 Bạn</span>
+          </div>
+          <div class="role-desc">Tổ chức trò chơi, hát múa, đố vui, phát sữa tươi, bánh kẹo, đồ chơi và chơi cùng 25 bé trong suốt buổi sáng.</div>
+        </div>
+
+        <div class="role-card" style="grid-column: 1 / -1;">
+          <div class="role-header">
+            <span>Ban Truyền Thông & Kỷ Niệm</span>
+            <span class="role-count">1 Bạn</span>
+          </div>
+          <div class="role-desc">Ghi lại những khoảnh khắc đẹp, ý nghĩa và ấm áp của cả nhóm một cách kín đáo, tôn trọng sự riêng tư của mái ấm.</div>
         </div>
       </div>
     </section>
@@ -768,55 +860,6 @@
       </div>
     </section>
 
-    <!-- Phân Công Nhóm 10 Bạn -->
-    <section class="card">
-      <div class="card-title">
-        <div class="tag-icon">👥</div>
-        <span>Phân Công Nhiệm Vụ (Team 10 Bạn)</span>
-      </div>
-      <div class="team-grid">
-        <div class="role-card">
-          <div class="role-header">
-            <span>Trưởng Đoàn & Điều Phối</span>
-            <span class="role-count">1 Bạn (Hiệp)</span>
-          </div>
-          <div class="role-desc">Phụ trách chung chi phí, liên hệ Sư cô, điều phối xe chở hàng, kiểm soát timeline từ cổng Bách Khoa.</div>
-        </div>
-
-        <div class="role-card">
-          <div class="role-header">
-            <span>Ban Hậu Cần & Kho Vận</span>
-            <span class="role-count">3 Bạn</span>
-          </div>
-          <div class="role-desc">Kiểm đếm quà, bốc xếp hàng từ xe vào kho bếp, phân loại đồ dùng/đồ chơi các bạn mang theo.</div>
-        </div>
-
-        <div class="role-card">
-          <div class="role-header">
-            <span>Ban Hoạt Náo Trẻ Em</span>
-            <span class="role-count">3 Bạn</span>
-          </div>
-          <div class="role-desc">Bắt nhịp bài hát, chơi đố vui, phát quà bánh kẹo, tặng đồ chơi và hỗ trợ các bé ăn uống vui vẻ.</div>
-        </div>
-
-        <div class="role-card">
-          <div class="role-header">
-            <span>Ban Thăm Hỏi Các Cụ</span>
-            <span class="role-count">2 Bạn</span>
-          </div>
-          <div class="role-desc">Sang khu phòng người già hỏi thăm sức khỏe, bóp tay bóp chân, lắng nghe các cụ chia sẻ.</div>
-        </div>
-
-        <div class="role-card" style="grid-column: 1 / -1;">
-          <div class="role-header">
-            <span>Ban Truyền Thông & Kỷ Niệm</span>
-            <span class="role-count">1 Bạn</span>
-          </div>
-          <div class="role-desc">Chụp ảnh, quay những khoảnh khắc đẹp của cả nhóm một cách kín đáo, tôn trọng hình ảnh cá nhân của các bé và các cụ.</div>
-        </div>
-      </div>
-    </section>
-
     <!-- Lưu Ý Quan Trọng -->
     <section class="card">
       <div class="card-title">
@@ -825,7 +868,7 @@
       </div>
       <div class="note-item">
         <span class="note-icon">✔</span>
-        <div><strong>Đúng giờ:</strong> Có mặt tại cổng Bách Khoa lúc 7h30 sáng để cả đoàn kịp xuất phát lúc 8h00, đảm bảo tiến độ buổi sáng của chùa.</div>
+        <div><strong>Đúng giờ:</strong> Có mặt tại cổng Bách Khoa lúc 7h30 sáng Chủ Nhật để cả đoàn kịp xuất phát lúc 8h00.</div>
       </div>
       <div class="note-item">
         <span class="note-icon">✔</span>
@@ -833,7 +876,7 @@
       </div>
       <div class="note-item">
         <span class="note-icon">✔</span>
-        <div><strong>Vệ sinh cá nhân:</strong> Rửa tay sát khuẩn sạch sẽ trước khi tiếp xúc, bế ẵm các bé sơ sinh hoặc đút cơm cho các em.</div>
+        <div><strong>Vệ sinh cá nhân:</strong> Rửa tay sát khuẩn sạch sẽ trước khi tiếp xúc các cụ già hoặc phát đồ ăn cho các em.</div>
       </div>
       <div class="note-item">
         <span class="note-icon">✔</span>
